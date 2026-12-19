@@ -31,7 +31,7 @@ Os produtos rodam sobre serviços de plataforma que vêm junto com qualquer cont
 | **Kanri** | Tenants, planos e licenças |
 | **Mado** | Console web para administrar a organização e operar os produtos |
 
-## BYOC: na nuvem do cliente
+## BYOC
 
 A Kumi pode rodar na nossa nuvem ou inteira na nuvem do cliente (Bring Your Own Cloud). A infra é
 declarada em Helm e GitOps e sobe do zero de forma reproduzível, sem passos manuais além da
